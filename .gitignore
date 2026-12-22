@@ -1,0 +1,16 @@
+# Survey data (too large for GitHub, download it yourself, see README)
+data/*.csv
+data/*.zip
+
+# Python virtual environment
+venv/
+.venv/
+
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
